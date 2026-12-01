@@ -1,0 +1,21 @@
+{
+  "meta.title": "Checkbox group",
+  "meta.description": "Manage a set of checkbox values with options, custom slots, select-all, min/max limits, and disabled states.",
+  "props.modelValue": "Selected values; controlled when provided.",
+  "props.defaultValue": "Initially selected values when uncontrolled.",
+  "props.options": "Option list; when empty, the default slot renders custom checkboxes.",
+  "props.disabled": "Disable the whole group.",
+  "props.direction": "Layout direction.",
+  "props.min": "Minimum selected count.",
+  "props.max": "Maximum selected count.",
+  "props.name": "Native name.",
+  "props.ariaLabel": "Accessible name for the group.",
+  "props.selectAll": "Whether to show a select-all checkbox; only applies in options mode.",
+  "props.selectAllLabel": "Label for the select-all checkbox; empty hides it.",
+  "props.size": "Size.",
+  "events.update:modelValue": "Emitted when the selected set changes.",
+  "events.change": "Emitted with the selected set after user interaction.",
+  "slots.default": "Custom checkbox list.",
+  "examples.BasicDemo": "Options and direction",
+  "examples.FeaturesDemo": "Select all, limits, and custom content"
+}

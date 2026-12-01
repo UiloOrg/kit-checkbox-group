@@ -1,0 +1,5 @@
+{
+  "meta.title": "复选框组",
+  "meta.description": "管理一组复选值，支持选项列表、自定义插槽、全选半选、最少/最多选择与禁用。",
+  "examples.FeaturesDemo": "全选、限制与自定义"
+}
