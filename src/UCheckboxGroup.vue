@@ -126,10 +126,10 @@ export interface Slots {
 
 <script setup lang="ts">
 import { UCheckbox } from '@uilo/kit-checkbox';
-import { useComponentSize } from '@uilo/kit-config';
+import { useComponentSize, useComponentProps } from '@uilo/kit-config';
 import { computed, ref } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   modelValue: undefined,
   defaultValue: () => [],
   options: () => [],
@@ -143,7 +143,8 @@ const props = withDefaults(defineProps<Props>(), {
   selectAllLabel: '',
 });
 const emit = defineEmits<Emits>();
-const size = useComponentSize(props, ['sm', 'md', 'lg'] as const);
+const props = useComponentProps('UCheckboxGroup', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'] as const, 'UCheckboxGroup');
 defineSlots<Slots>();
 
 const inner = ref<CheckboxValue[]>([...props.defaultValue]);
@@ -206,7 +207,7 @@ const toggleAll = (): void => {
 <template>
   <div
     class="u-checkbox-group"
-    :class="[`u-checkbox-group--${direction}`, `u-checkbox-group--${size}`]"
+    :class="[`u-checkbox-group--${direction}`, `u-checkbox-group--${resolvedSize}`]"
     role="group"
     :aria-label="ariaLabel || undefined"
   >
@@ -216,7 +217,7 @@ const toggleAll = (): void => {
       :indeterminate="someChecked"
       :disabled="disabled"
       :label="selectAllLabel"
-      :size="size"
+      :size="resolvedSize"
       @update:model-value="toggleAll"
     />
     <UCheckbox
@@ -226,7 +227,7 @@ const toggleAll = (): void => {
       :disabled="isOptionDisabled(option)"
       :label="option.label"
       :name="name"
-      :size="size"
+      :size="resolvedSize"
       @update:model-value="toggle(option.value)"
     />
     <slot

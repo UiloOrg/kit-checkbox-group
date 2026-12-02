@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as UCheckboxGroup } from './UCheckboxGroup.vue';
 export type {
   CheckboxGroupDirection,

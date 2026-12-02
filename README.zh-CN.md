@@ -216,20 +216,20 @@ const onChange = (value: (string | number)[]): void => {
 
 ### 属性
 
-| 属性              | 类型                     | 默认值         | 说明                                          |
-| ----------------- | ------------------------ | -------------- | --------------------------------------------- |
-| `modelValue?`     | `CheckboxValue[]`        | `—`            | 选中值集合；传入时受控。                      |
-| `defaultValue?`   | `CheckboxValue[]`        | `[]`           | 非受控时的初始选中值。                        |
-| `options?`        | `CheckboxOption[]`       | `[]`           | 选项列表；为空时使用默认插槽自定义。          |
-| `disabled?`       | `boolean`                | `false`        | 禁用整个组。                                  |
-| `direction?`      | `CheckboxGroupDirection` | `'horizontal'` | 排列方向。                                    |
-| `min?`            | `number`                 | `0`            | 最少选中数量。                                |
-| `max?`            | `number`                 | `Infinity`     | 最多选中数量。                                |
-| `name?`           | `string`                 | `—`            | 原生 name。                                   |
-| `ariaLabel?`      | `string`                 | `—`            | 组的无障碍名称。                              |
-| `selectAll?`      | `boolean`                | `false`        | 是否显示全选复选框；仅在 options 模式下生效。 |
-| `selectAllLabel?` | `string`                 | `—`            | 全选复选框文案；为空时不渲染全选。            |
-| `size?`           | `CheckboxGroupSize`      | `'md'`         | 尺寸。                                        |
+| 属性              | 类型                     | 默认值                     | 说明                                          |
+| ----------------- | ------------------------ | -------------------------- | --------------------------------------------- |
+| `modelValue?`     | `CheckboxValue[]`        | `—`                        | 选中值集合；传入时受控。                      |
+| `defaultValue?`   | `CheckboxValue[]`        | `[]`                       | 非受控时的初始选中值。                        |
+| `options?`        | `CheckboxOption[]`       | `[]`                       | 选项列表；为空时使用默认插槽自定义。          |
+| `disabled?`       | `boolean`                | `false`                    | 禁用整个组。                                  |
+| `direction?`      | `CheckboxGroupDirection` | `'horizontal'`             | 排列方向。                                    |
+| `min?`            | `number`                 | `0`                        | 最少选中数量。                                |
+| `max?`            | `number`                 | `Number.POSITIVE_INFINITY` | 最多选中数量。                                |
+| `name?`           | `string`                 | `''`                       | 原生 name。                                   |
+| `ariaLabel?`      | `string`                 | `''`                       | 组的无障碍名称。                              |
+| `selectAll?`      | `boolean`                | `false`                    | 是否显示全选复选框；仅在 options 模式下生效。 |
+| `selectAllLabel?` | `string`                 | `''`                       | 全选复选框文案；为空时不渲染全选。            |
+| `size?`           | `CheckboxGroupSize`      | `'md'`                     | 尺寸。                                        |
 
 ### 事件
 

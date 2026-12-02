@@ -216,20 +216,20 @@ const onChange = (value: (string | number)[]): void => {
 
 ### Props
 
-| Prop              | Type                     | Default        | Description                                                          |
-| ----------------- | ------------------------ | -------------- | -------------------------------------------------------------------- |
-| `modelValue?`     | `CheckboxValue[]`        | `—`            | Selected values; controlled when provided.                           |
-| `defaultValue?`   | `CheckboxValue[]`        | `[]`           | Initially selected values when uncontrolled.                         |
-| `options?`        | `CheckboxOption[]`       | `[]`           | Option list; when empty, the default slot renders custom checkboxes. |
-| `disabled?`       | `boolean`                | `false`        | Disable the whole group.                                             |
-| `direction?`      | `CheckboxGroupDirection` | `'horizontal'` | Layout direction.                                                    |
-| `min?`            | `number`                 | `0`            | Minimum selected count.                                              |
-| `max?`            | `number`                 | `Infinity`     | Maximum selected count.                                              |
-| `name?`           | `string`                 | `—`            | Native name.                                                         |
-| `ariaLabel?`      | `string`                 | `—`            | Accessible name for the group.                                       |
-| `selectAll?`      | `boolean`                | `false`        | Whether to show a select-all checkbox; only applies in options mode. |
-| `selectAllLabel?` | `string`                 | `—`            | Label for the select-all checkbox; empty hides it.                   |
-| `size?`           | `CheckboxGroupSize`      | `'md'`         | Size.                                                                |
+| Prop              | Type                     | Default                    | Description                                                          |
+| ----------------- | ------------------------ | -------------------------- | -------------------------------------------------------------------- |
+| `modelValue?`     | `CheckboxValue[]`        | `—`                        | Selected values; controlled when provided.                           |
+| `defaultValue?`   | `CheckboxValue[]`        | `[]`                       | Initially selected values when uncontrolled.                         |
+| `options?`        | `CheckboxOption[]`       | `[]`                       | Option list; when empty, the default slot renders custom checkboxes. |
+| `disabled?`       | `boolean`                | `false`                    | Disable the whole group.                                             |
+| `direction?`      | `CheckboxGroupDirection` | `'horizontal'`             | Layout direction.                                                    |
+| `min?`            | `number`                 | `0`                        | Minimum selected count.                                              |
+| `max?`            | `number`                 | `Number.POSITIVE_INFINITY` | Maximum selected count.                                              |
+| `name?`           | `string`                 | `''`                       | Native name.                                                         |
+| `ariaLabel?`      | `string`                 | `''`                       | Accessible name for the group.                                       |
+| `selectAll?`      | `boolean`                | `false`                    | Whether to show a select-all checkbox; only applies in options mode. |
+| `selectAllLabel?` | `string`                 | `''`                       | Label for the select-all checkbox; empty hides it.                   |
+| `size?`           | `CheckboxGroupSize`      | `'md'`                     | Size.                                                                |
 
 ### Events
 
