@@ -20,7 +20,7 @@ import { UCheckboxGroup } from '@uilo/kit-checkbox-group';
 <style scoped>
 .gallery-demo {
   box-sizing: border-box;
-  width: 180px;
+  width: calc(180 * var(--uilo-unit));
   padding: var(--uilo-space-3);
   background: var(--uilo-color-bg-surface);
   border-radius: var(--uilo-radius-lg);
