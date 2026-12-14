@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-checkbox-group/blob/main
 
 Manage a set of checkbox values with options, custom slots, select-all, min/max limits, and disabled states.
 
-- Category：Form
-- Since：0.2.0
-- Repository：[UiloOrg/kit-checkbox-group](https://github.com/UiloOrg/kit-checkbox-group)
-- Documentation：[uilo.dev/components/checkbox-group](https://uilo.dev/components/checkbox-group)
+- Category: Form
+- Since: 0.2.0
+- Repository: [UiloOrg/kit-checkbox-group](https://github.com/UiloOrg/kit-checkbox-group)
+- Documentation: [uiloorg.github.io/kit/components/checkbox-group](https://uiloorg.github.io/kit/components/checkbox-group)
 
 ## Install
 

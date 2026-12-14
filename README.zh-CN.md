@@ -16,7 +16,7 @@
 - 分类：表单
 - 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-checkbox-group](https://github.com/UiloOrg/kit-checkbox-group)
-- 文档：[uilo.dev/zh-CN/components/checkbox-group](https://uilo.dev/zh-CN/components/checkbox-group)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/checkbox-group](https://uiloorg.github.io/kit/zh-CN/components/checkbox-group)
 
 ## 安装
 
