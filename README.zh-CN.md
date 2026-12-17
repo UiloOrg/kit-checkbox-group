@@ -32,7 +32,7 @@ import { UCheckboxGroup } from '@uilo/kit-checkbox-group';
 
 ## 示例
 
-### 基础用法
+### BasicDemo
 
 ```vue
 <script setup lang="ts">
