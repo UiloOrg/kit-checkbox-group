@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { h } from 'vue';
 
 import { UCheckbox } from '@uilo/kit-checkbox';
+import { UCheckboxGroup as UCheckboxGroupFromIndex } from '../src';
 import UCheckboxGroup from '../src/UCheckboxGroup.vue';
 
 const options = [
@@ -108,5 +109,53 @@ describe('UCheckboxGroup', () => {
     const checkbox = wrapper.findComponent(UCheckbox);
     expect(checkbox.props('modelValue')).toBe(true);
     expect(checkbox.props('disabled')).toBe(true);
+  });
+
+  it('自定义插槽 toggle 可取消选中并遵守最少选择', async () => {
+    const slot = (slotProps: {
+      isChecked: (value: string) => boolean;
+      toggle: (value: string) => void;
+      isDisabled: (value: string) => boolean;
+    }) =>
+      h(UCheckbox, {
+        modelValue: slotProps.isChecked('a'),
+        label: '自定义',
+        'onUpdate:modelValue': () => slotProps.toggle('a'),
+      });
+
+    const removable = mount(UCheckboxGroup, {
+      props: { modelValue: ['a'] },
+      slots: { default: slot },
+    });
+    await removable.find('input').setValue(false);
+    expect(removable.emitted('update:modelValue')?.at(-1)).toEqual([[]]);
+    expect(removable.emitted('change')?.at(-1)).toEqual([[]]);
+
+    const pinned = mount(UCheckboxGroup, {
+      props: { modelValue: ['a'], min: 1 },
+      slots: { default: slot },
+    });
+    await pinned.find('input').setValue(false);
+    expect(pinned.emitted('update:modelValue')).toBeUndefined();
+  });
+
+  it('全选在全部选中时取消可选项', async () => {
+    const wrapper = mount(UCheckboxGroup, {
+      props: {
+        options,
+        modelValue: ['read', 'write'],
+        selectAll: true,
+        selectAllLabel: '全选',
+      },
+    });
+    const selectAllInput = wrapper.findAll('input')[0];
+    expect((selectAllInput.element as HTMLInputElement).checked).toBe(true);
+    await selectAllInput.setValue(false);
+    expect(wrapper.emitted('update:modelValue')?.at(-1)).toEqual([[]]);
+    expect(wrapper.emitted('change')?.at(-1)).toEqual([[]]);
+  });
+
+  it('包入口导出组件', () => {
+    expect(UCheckboxGroupFromIndex).toBe(UCheckboxGroup);
   });
 });
