@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-checkbox-group/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Manage a set of checkbox values with options, custom slots, select-all, min/max limits, and disabled states.
 
 - Category: Form

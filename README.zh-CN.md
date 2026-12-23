@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-checkbox-group/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 管理一组复选值，支持选项列表、自定义插槽、全选半选、最少/最多选择与禁用。
 
 - 分类：表单
