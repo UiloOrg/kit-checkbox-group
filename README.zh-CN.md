@@ -12,7 +12,6 @@
 管理一组复选值，支持选项列表、自定义插槽、全选半选、最少/最多选择与禁用。
 
 - 分类：表单
-- 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-checkbox-group](https://github.com/UiloOrg/kit-checkbox-group)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/checkbox-group](https://uiloorg.github.io/kit/zh-CN/components/checkbox-group)
 
