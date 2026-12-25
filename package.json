@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-checkbox-group",
   "version": "1.0.0",
-  "description": "Uilo 复选框组组件",
+  "description": "Checkbox group component for Uilo",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
